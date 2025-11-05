@@ -1,0 +1,13 @@
+                      
+table#datatablesSimple td, 
+table#datatablesSimple th {
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+max-width: 200px;
+vertical-align: middle;
+}
+
+table#datatablesSimple td {
+line-height: 1.5;
+}                    
